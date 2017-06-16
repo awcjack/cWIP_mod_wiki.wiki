@@ -35,3 +35,6 @@ Adding table in "language" <br />
 　tag : directory name<br />
 　language : name<br />
 　git : prefix link of your file<br />
+
+### Update
+Same as below
