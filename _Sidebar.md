@@ -1,6 +1,6 @@
-# Home
+## Home
 
-# Function (Normal User)
+## Function (Normal User)
 
 [[Custom Font Downloader]]
 
@@ -10,5 +10,5 @@
 
 [[Misc]]
 
-# Function (Developer/Translator)
+## Function (Developer/Translator)
 
