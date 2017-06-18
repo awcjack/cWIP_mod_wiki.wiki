@@ -2,7 +2,7 @@
 [Template](https://github.com/awcjack/payday-2-cWIP-mod-text/blob/master/cht/list.txt)<br />
 **JSON format**
 
-tag : prefix of file name (please ensure all letter are able to read by payday which means English and number)
+tag : prefix of file name (please ensure all letter are able to read by payday which means English and number)<br />
 author : Just the name of translator<br />
 link : link XD
 
