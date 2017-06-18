@@ -16,7 +16,7 @@ But there are many ways to obtain the permission of export.
 ## Export to Excel
 After export<br />
 ModPath/translate_list<br />
-Just copy and paste to excel file LOL
+Just copy and paste to excel file LOL<br />
 [Template (19/7/2017)](https://goo.gl/rxidrz)
 
 ModPath/translate_list/idstring<br />
