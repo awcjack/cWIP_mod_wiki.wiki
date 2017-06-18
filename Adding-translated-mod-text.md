@@ -1,17 +1,17 @@
 ## 1.Create the list of language(should be created by translator of whole game)
-[Template](https://github.com/awcjack/payday-2-cWIP-mod-text/blob/master/cht/list.txt)
+[Template](https://github.com/awcjack/payday-2-cWIP-mod-text/blob/master/cht/list.txt)<br />
 **JSON format**
 
 tag : prefix of file name (please ensure all letter are able to read by payday which means English and number)
-author : Just the name of translator
+author : Just the name of translator<br />
 link : link XD
 
 ## 2.Create the list of all file you translated
-[Template](https://raw.githubusercontent.com/awcjack/payday-2-cWIP-mod-text/master/awcjack/list.txt)
+[Template](https://raw.githubusercontent.com/awcjack/payday-2-cWIP-mod-text/master/awcjack/list.txt)<br />
 **JSON format**
 
-link : raw link of **folder** which use for conjugate with the file name to download the data
-name : the name displays to user
+link : raw link of **folder** which use for conjugate with the file name to download the data<br />
+name : the name displays to user<br />
 tag : file name 
 
 ## 3.Check the format
