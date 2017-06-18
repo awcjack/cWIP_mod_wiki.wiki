@@ -1,4 +1,4 @@
-## Home
+[[Home]]
 
 ## Function (Normal User)
 
@@ -11,4 +11,12 @@
 [[Misc]]
 
 ## Function (Developer/Translator)
+[[Adding Language]]
 
+[[Font]]
+
+[[Adding translated mod text]]
+
+[[Import]]
+
+[[Export]]
